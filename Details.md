@@ -1,0 +1,3 @@
+Welcome to the RockPaperScissorGame wiki!
+
+Write a socket server program named RockPaperScissorsServer, which communicates with players (clients). Server sends it's name to the player and in return receives the name of the player. Let’s assume 1 is Rock, 2 is Paper and 3 is Scissors. Next Server receives any of the 3 number from the player, generate a random number between 1 to 3 itself and then apply the Rock Paper Scissors game logic (which is paper beats rock, rock beats scissors, scissors beats paper), Then it will tell the player if the player or server has won mentioning the name of the player. Write another client program to communicate with the server. *Bonus marks for making the server such a way the any time any player can leave and another player can join.
